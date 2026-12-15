@@ -1,0 +1,5 @@
+ACTUALIZACIÓN: VERIFICACIÓN DE IDENTIDAD PARA INSCRIPCIONES
+
+El texto de la sección Inscripciones fue actualizado para establecer como mecanismo de identificación el número de Cédula de Identidad (CI) y el nombre completo del piloto, ambos comparados contra el padrón oficial de afiliados.
+
+IMPORTANTE: Este cambio actualiza la interfaz y las instrucciones visibles. No implementa todavía una verificación real. Para que funcione, hace falta conectar una base de datos privada con el padrón de afiliados y validar que ambos datos coincidan, que la afiliación esté aprobada y vigente y que la documentación médica esté verificada. GitHub Pages por sí solo no puede realizar esa comprobación segura.

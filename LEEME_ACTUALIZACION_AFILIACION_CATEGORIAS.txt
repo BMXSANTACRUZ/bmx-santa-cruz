@@ -1,0 +1,19 @@
+ACTUALIZACIÓN BMX SANTA CRUZ – AFILIACIÓN Y CATEGORÍAS
+
+Cambios incluidos en esta versión:
+- Campo de fecha de nacimiento y edad calculada automáticamente.
+- Selector con las categorías indicadas por la Asociación:
+  * Strider 3 y 4 años, varones y damas.
+  * Challenger 5 a 16 años, varones y damas.
+  * Challenger 17–24 y 30–35 años, varones y damas.
+  * Cruceros 17–24 y 35–39 años, varones y damas.
+  * Cruceros 40 años y más (aparece una sola vez porque el renglón fue repetido en la lista recibida).
+  * Junior, Sub 23 y Elite, varones y damas.
+- Fotografía frontal del rostro del piloto obligatoria, JPG, PNG o WEBP, con vista previa.
+- Se mantiene el requisito de cobertura médica según edad y la carga del comprobante de afiliación.
+- Se conserva la imagen original de los auspiciadores sin alteraciones.
+
+IMPORTANTE SOBRE ENVÍO AUTOMÁTICO:
+El correo de destino previsto es bmxsantacruzdepartamental@gmail.com. Esta actualización sigue siendo únicamente la interfaz del formulario. GitHub Pages por sí solo no puede enviar automáticamente correos ni adjuntar documentos. Para habilitar el envío real se requiere conectar un backend seguro (o un servicio de formularios con almacenamiento privado), configurar sus credenciales y probar el envío de datos y archivos. No se debe cargar información personal real hasta completar esa integración.
+
+La edad se calcula con la fecha de nacimiento al día en que se consulta el formulario. La categoría se selecciona manualmente entre las opciones publicadas; la Asociación debe validar que corresponda a la reglamentación y temporada vigente.

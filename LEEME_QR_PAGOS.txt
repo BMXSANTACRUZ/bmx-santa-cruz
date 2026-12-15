@@ -1,0 +1,11 @@
+ACTUALIZACIÓN: CÓDIGOS QR DE YAPE
+
+Se incorporó una sección pública "Pagos" con cuatro códigos QR:
+- Afiliación anual: Bs. 150.
+- Inscripción departamental Championship o Master: Bs. 70.
+- Inscripción departamental bicicleta de equilibrio, Challenger o Crucero: Bs. 50.
+- Entrada por persona a fecha departamental: Bs. 5.
+
+Privacidad: las imágenes visibles en la página contienen únicamente el área del código QR. Se recortó el resto de las capturas originales para que el nombre del titular, la fecha de validez y otros datos impresos fuera del código no aparezcan en la web. El QR no fue reconstruido ni alterado; se conservó su imagen original dentro del recorte. Al escanearlo desde Yape, la aplicación mostrará los datos del destinatario según la configuración del QR.
+
+Importante: el portal sigue siendo un sitio estático de GitHub Pages. Esta sección muestra los QR, pero no confirma pagos automáticamente ni recibe comprobantes. La Asociación debe verificar el abono y el comprobante antes de aprobar afiliaciones o inscripciones.

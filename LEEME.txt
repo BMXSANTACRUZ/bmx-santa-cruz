@@ -1,29 +1,32 @@
-BMX SANTA CRUZ - SITIO WEB INICIAL
+ACTUALIZACIÓN BMX SANTA CRUZ
 
-Contenido:
-- index.html: página principal
-- styles.css: diseño adaptable a celulares y computadoras
-- script.js: menú móvil y año automático
-- assets/logo-bmx-santa-cruz.jpg: logotipo proporcionado
-- assets/hero-bmx-santa-cruz.png: fotografía de competencia para la portada
+Incluye:
+- Sitio público con Asociación, calendario, categorías, noticias y Tribunal.
+- Accesos WhatsApp.
+- Galería fotográfica inicial y sección de videos preparada para insertar contenido autorizado.
+- Formulario visual de denuncia con los campos solicitados y vista previa de imágenes adjuntas.
 
-PUBLICACIÓN GRATUITA CON GITHUB PAGES:
-1. Crea una cuenta en https://github.com/ si todavía no tienes.
-2. Crea un repositorio público llamado bmx-santa-cruz-web.
-3. Sube todos los archivos y carpetas de este paquete (no subas solamente el ZIP).
-4. En el repositorio entra a Settings > Pages.
-5. En Build and deployment selecciona Deploy from a branch.
-6. Elige la rama main y la carpeta /(root), guarda.
-7. GitHub te mostrará la dirección pública del sitio cuando termine la publicación.
+IMPORTANTE SOBRE EL FORMULARIO:
+Esta versión es únicamente la interfaz. No envía correos ni guarda denuncias. Para habilitar recepción real se debe conectar un backend seguro, autenticación, almacenamiento privado de imágenes y notificación a bmxsantacruzdepartamental@gmail.com. No recolectar datos reales hasta completar esa integración. El sistema debe restringir los expedientes a la Presidencia del Tribunal, sin acceso automático del Directorio.
 
-ANTES DE PUBLICAR:
-- Completar WhatsApp, correo y enlaces de redes sociales en index.html.
-- Confirmar calendario, sede, horarios y tarifas de la próxima competencia.
-- La portada ya utiliza la fotografía de competencia proporcionada.
-- Reemplazar otras fotografías de muestra por fotografías oficiales de la Asociación.
-- Completar nombres de directiva, historia y documentos oficiales.
+ARCHIVOS:
+Subir index.html, styles.css y script.js a la raíz de la rama main. Subir el contenido completo de assets/ a la carpeta assets/ existente. No borrar archivos previos que no estén incluidos.
 
-NOTA:
-Es una web estática; no incluye panel administrativo ni base de datos. Para cambiar textos,
-fechas o fotos se editan los archivos y se vuelven a subir. El hosting de GitHub Pages para
-sitios estáticos puede utilizarse sin costo en repositorios públicos, sujeto a sus condiciones.
+
+ACTUALIZACIÓN INSTITUCIONAL:
+- Se incorpora el PDF oficial de Normativa Interna del Tribunal en assets/normativa-tribunal-etica-bmx-santa-cruz.pdf, disponible para consulta y descarga pública.
+- Se publica como contacto de Presidencia del Tribunal: daniela.soliz@gmail.com.
+- Se renueva visualmente la sección Categorías con fotografías reales de BMX proporcionadas para el sitio.
+- Se añade una cuadrícula de espacios para logotipos de patrocinadores. Los logotipos reales aún deben ser proporcionados por la Asociación; no se han inventado ni sustituido por marcas ficticias.
+
+Para publicar:
+1. Subir index.html, styles.css y script.js a la raíz de main.
+2. Subir el contenido de assets/ a la carpeta assets/ existente, incluida la normativa PDF.
+3. No eliminar otros archivos de la carpeta assets.
+
+ACLARACIÓN IMPORTANTE SOBRE LOGOTIPOS DE AUSPICIADORES
+Esta versión reemplaza la entrega anterior. Los 10 archivos de logotipos se copian directamente desde los archivos originales recibidos, byte por byte. No se convierten, redibujan, recolorean, recortan, retocan ni comprimen. La página solo ajusta su presentación en pantalla mediante object-fit: contain para mostrar cada imagen completa y conservar sus proporciones.
+No reutilizar la versión anterior del ZIP para publicar los patrocinadores.
+
+AJUSTE VISUAL DE AUSPICIADORES
+Se redujo el espacio de presentación de cada logotipo (68 px escritorio y 58 px móvil). Los archivos originales no fueron alterados; solo cambió el tamaño visual en CSS.

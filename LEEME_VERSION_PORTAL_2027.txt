@@ -1,0 +1,32 @@
+BMX SANTA CRUZ – ACTUALIZACIÓN DEL PORTAL
+
+Incluye:
+- Secciones públicas para reglamentos departamental y nacional.
+- Sección de comunicados institucionales.
+- Sección de entradas con precio informado: Bs. 5 por persona y por fecha departamental.
+- Navegación hacia reglamentos, comunicados y entradas.
+- Prototipo independiente del panel administrativo: panel-administracion-prototipo.html.
+- Se conservan los archivos de patrocinadores originales sin alteración.
+- Se mantienen los formularios de afiliación y categorías de la actualización previa.
+
+IMPORTANTE: ALCANCE REAL DE ESTA ENTREGA
+Esta es una actualización de interfaz y estructura pública. No es todavía una plataforma final transaccional. GitHub Pages no puede autenticar administradores, guardar archivos enviados, administrar calendarios dinámicos, enviar correos con adjuntos, generar entradas QR seguras ni verificar transferencias por sí solo.
+
+CUENTA BANCARIA PERSONAL
+Como la cuenta receptora es personal, el diseño contempla inicialmente pagos con QR bancario estático y verificación manual por Secretaría, siempre que el titular autorice el uso y la publicación del QR. No se debe mostrar número de cuenta, nombre personal ni QR en el sitio hasta que el titular autorice expresamente. El comprobante enviado por el usuario no es prueba suficiente de pago acreditado; Secretaría debe verificar el abono en la cuenta.
+Para automatización real se recomienda una cuenta institucional o un proveedor de pagos que ofrezca confirmación de transacciones por API/webhook.
+
+PARA TENER LA VERSIÓN FINAL FUNCIONAL
+1. Contratar/configurar backend con autenticación individual para Presidente, Secretaria y Director Técnico.
+2. Crear base de datos de afiliados, calendario, inscripciones, comunicados, reglamentos y entradas.
+3. Crear almacenamiento privado para pólizas, fotos de rostro y comprobantes.
+4. Configurar correo institucional bmxsantacruzdepartamental@gmail.com para notificaciones.
+5. Integrar un servicio de pagos con confirmación fiable; si se mantiene cuenta personal, usar revisión manual hasta disponer de integración autorizada.
+6. Configurar emisión y validación de QR únicos de entradas.
+7. Probar permisos, privacidad, pagos, correos y flujos completos antes de publicar.
+
+PANEL ADMINISTRATIVO
+El archivo panel-administracion-prototipo.html es una maqueta de funciones futuras. No contiene autenticación y sus botones están deshabilitados intencionalmente. No debe considerarse un panel privado seguro ni compartirse como si ya administrara el sitio.
+
+PUBLICACIÓN EN GITHUB PAGES
+Subir el contenido del directorio del sitio a la raíz del repositorio en la rama main. No borrar ni modificar los logotipos originales de patrocinadores. Después de confirmar los cambios, esperar la publicación y recargar con Ctrl+F5.

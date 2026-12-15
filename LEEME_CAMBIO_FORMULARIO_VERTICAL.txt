@@ -1,0 +1,13 @@
+AJUSTE VISUAL – FORMULARIO DE AFILIACIÓN
+
+Se modificó únicamente el CSS para presentar todos los datos del piloto en una sola columna vertical: un campo debajo del otro, también en escritorio y dispositivos móviles.
+
+No se modificaron:
+- Los campos, categorías ni requisitos de afiliación.
+- Los documentos ni archivos originales.
+- Los logotipos de auspiciadores.
+- La estructura ni otras secciones del sitio.
+
+Para publicar: reemplazar únicamente styles.css en la raíz del repositorio GitHub y confirmar el cambio en la rama main. Después recargar la página con Ctrl+F5.
+
+Este ajuste es visual. No habilita todavía el envío automático de solicitudes.
