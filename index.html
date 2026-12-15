@@ -17,8 +17,8 @@
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Navegación principal">
       <a href="#asociacion">Asociación</a><a href="#afiliacion">Afiliación</a><a href="#calendario">Calendario</a><a href="#inscripciones">Inscripciones</a>
-      <a href="#categorias">Categorías</a><a href="#noticias">Noticias</a>
-      <a href="#galeria">Galería</a><a href="#videos">Videos</a><a href="#tribunal">Tribunal</a><a href="#contacto">Contacto</a><a class="nav-whatsapp" href="https://wa.me/59178450481?text=Hola%2C%20me%20comunico%20con%20la%20Asociaci%C3%B3n%20Departamental%20de%20BMX%20Santa%20Cruz." target="_blank" rel="noopener">WhatsApp ↗</a>
+      <a href="#pagos">Pagos</a><a href="#reglamentos">Reglamentos</a><a href="#comunicados">Comunicados</a><a href="#categorias">Categorías</a><a href="#noticias">Noticias</a>
+      <a href="#galeria">Galería</a><a href="#videos">Videos</a><a href="#entradas">Entradas</a><a href="#tribunal">Tribunal</a><a href="#contacto">Contacto</a><a class="nav-whatsapp" href="https://wa.me/59178450481?text=Hola%2C%20me%20comunico%20con%20la%20Asociaci%C3%B3n%20Departamental%20de%20BMX%20Santa%20Cruz." target="_blank" rel="noopener">WhatsApp ↗</a>
     </nav>
   </header>
 
@@ -69,19 +69,25 @@
           <div class="form-grid">
             <label>Nombre completo del piloto<input name="pilot_name" required maxlength="160" autocomplete="name" placeholder="Nombre y apellidos"></label>
             <label>Fecha de nacimiento<input name="birth_date" id="pilot-birth" type="date" required></label>
+            <label>Edad del piloto<input id="pilot-age" type="text" readonly placeholder="Se calcula automáticamente" aria-live="polite"></label>
             <label>Documento de identidad<input name="pilot_document" required maxlength="40" placeholder="CI / documento"></label>
-            <label>Categoría<select name="category" required><option value="">Seleccionar categoría</option><option>Championship</option><option>Challenger</option><option>Cruceros</option><option>Strider</option></select></label>
+            <label>Categoría deportiva<select name="category" id="pilot-category" required><option value="">Seleccionar categoría</option><option value="Strider 3 años varones">Strider · 3 años · Varones</option><option value="Strider 3 años damas">Strider · 3 años · Damas</option><option value="Strider 4 años varones">Strider · 4 años · Varones</option><option value="Strider 4 años damas">Strider · 4 años · Damas</option><option value="Challenger 5 años varones">Challenger · 5 años · Varones</option><option value="Challenger 5 años damas">Challenger · 5 años · Damas</option><option value="Challenger 6 años varones">Challenger · 6 años · Varones</option><option value="Challenger 6 años damas">Challenger · 6 años · Damas</option><option value="Challenger 7 años varones">Challenger · 7 años · Varones</option><option value="Challenger 7 años damas">Challenger · 7 años · Damas</option><option value="Challenger 8 años varones">Challenger · 8 años · Varones</option><option value="Challenger 8 años damas">Challenger · 8 años · Damas</option><option value="Challenger 9 años varones">Challenger · 9 años · Varones</option><option value="Challenger 9 años damas">Challenger · 9 años · Damas</option><option value="Challenger 10 años varones">Challenger · 10 años · Varones</option><option value="Challenger 10 años damas">Challenger · 10 años · Damas</option><option value="Challenger 11 años varones">Challenger · 11 años · Varones</option><option value="Challenger 11 años damas">Challenger · 11 años · Damas</option><option value="Challenger 12 años varones">Challenger · 12 años · Varones</option><option value="Challenger 12 años damas">Challenger · 12 años · Damas</option><option value="Challenger 13 años varones">Challenger · 13 años · Varones</option><option value="Challenger 13 años damas">Challenger · 13 años · Damas</option><option value="Challenger 14 años varones">Challenger · 14 años · Varones</option><option value="Challenger 14 años damas">Challenger · 14 años · Damas</option><option value="Challenger 15 años varones">Challenger · 15 años · Varones</option><option value="Challenger 15 años damas">Challenger · 15 años · Damas</option><option value="Challenger 16 años varones">Challenger · 16 años · Varones</option><option value="Challenger 16 años damas">Challenger · 16 años · Damas</option><option value="Challenger 17 - 24 años varones">Challenger · 17–24 años · Varones</option><option value="Challenger 17 - 24 años damas">Challenger · 17–24 años · Damas</option><option value="Challenger 30 - 35 años varones">Challenger · 30–35 años · Varones</option><option value="Challenger 30 - 35 años damas">Challenger · 30–35 años · Damas</option><option value="Cruceros 17 - 24 años varones">Cruceros · 17–24 años · Varones</option><option value="Cruceros 17 - 24 años damas">Cruceros · 17–24 años · Damas</option><option value="Cruceros 35 - 39 años varones">Cruceros · 35–39 años · Varones</option><option value="Cruceros 35 - 39 años damas">Cruceros · 35–39 años · Damas</option><option value="Cruceros 40 años y más">Cruceros · 40 años y más</option><option value="Junior varones">Junior · Varones</option><option value="Junior damas">Junior · Damas</option><option value="Sub 23 varones">Sub 23 · Varones</option><option value="Sub 23 damas">Sub 23 · Damas</option><option value="Elite varones">Elite · Varones</option><option value="Elite damas">Elite · Damas</option></select></label>
             <label>Club o equipo<input name="club" maxlength="120" placeholder="Si corresponde"></label>
             <label>Teléfono de contacto<input name="phone" required maxlength="40" type="tel" placeholder="Teléfono del responsable"></label>
             <label class="full-field">Nombre del padre, madre o tutor (si es menor de edad)<input name="guardian" maxlength="160" placeholder="Nombre completo"></label>
             <label class="full-field">Correo electrónico de contacto<input name="email" type="email" maxlength="160" placeholder="correo@ejemplo.com"></label>
           </div>
-          <div id="medical-requirement" class="medical-requirement" aria-live="polite">Ingresa la fecha de nacimiento para mostrar el requisito de cobertura médica.</div>
+          <label class="full-field">Fotografía del rostro del piloto (obligatoria)
+            <input id="pilot-face" name="pilot_face" type="file" accept="image/jpeg,image/png,image/webp" required>
+            <small>Adjunta una fotografía reciente, frontal y clara del rostro. Formatos: JPG, PNG o WEBP.</small>
+          </label>
+          <div id="face-preview" class="face-preview" aria-live="polite"></div>
+          <div id="medical-requirement" class="medical-requirement" aria-live="polite">Ingresa la fecha de nacimiento para mostrar la edad y el requisito de cobertura médica.</div>
           <label id="coverage-label">Documento de cobertura médica (PDF o imagen)<input id="coverage-file" name="coverage_file" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" required></label>
           <label>Comprobante de pago de afiliación – Bs. 150 (PDF o imagen)<input id="membership-payment" name="payment_receipt" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" required></label>
           <label class="consent-line"><input type="checkbox" required> Declaro que los datos y documentos proporcionados son auténticos y autorizo su revisión para el trámite de afiliación.</label>
-          <button class="button button-green" type="submit">Preparar solicitud de afiliación</button>
-          <p class="form-status" id="membership-status" role="status">Formulario demostrativo. Todavía no transmite ni almacena datos o archivos. No cargues documentación real hasta que se habilite el servicio seguro.</p>
+          <button class="button button-green" type="submit">Enviar solicitud de afiliación</button>
+          <p class="form-status" id="membership-status" role="status">Destino institucional previsto: bmxsantacruzdepartamental@gmail.com. El envío automático se habilitará al conectar el servicio seguro; por ahora este formulario es una vista previa y no transmite ni almacena datos o archivos.</p>
         </form>
       </div>
     </section>
@@ -104,12 +110,50 @@
       <p class="note">Consulta las convocatorias oficiales y los horarios actualizados en nuestras redes sociales antes de cada competencia.</p>
     </section>
 
+
+    <section class="section" id="reglamentos">
+      <div class="section-topline"><p class="eyebrow">DOCUMENTACIÓN OFICIAL</p><span class="section-index">REGLAMENTOS</span></div>
+      <div class="section-heading"><h2>REGLAS CLARAS.<br><em>COMPETENCIA SEGURA.</em></h2><p class="muted">Consulta los documentos oficiales vigentes de cada temporada.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><div class="news-number">01</div><h3>Reglamento Departamental</h3><p>El reglamento anual departamental se publicará aquí en PDF, con su fecha de vigencia y versión.</p><p class="note">Documento pendiente de carga por la Asociación.</p></article>
+        <article class="news-card"><div class="news-number">02</div><h3>Reglamento Nacional</h3><p>El reglamento nacional anual estará disponible para consulta y descarga.</p><p class="note">Documento pendiente de carga por la Asociación.</p></article>
+      </div>
+    </section>
+    <section class="section dark-section" id="comunicados">
+      <div class="section-topline"><p class="eyebrow">INFORMACIÓN INSTITUCIONAL</p><span class="section-index">COMUNICADOS</span></div>
+      <div class="section-heading"><h2>COMUNICADOS<br><em>OFICIALES.</em></h2><p class="muted">Convocatorias, avisos, resoluciones y noticias institucionales.</p></div>
+      <div class="news-grid">
+        <article class="news-card"><div class="news-number">01</div><h3>Publicaciones oficiales</h3><p>Los comunicados se incorporarán desde el panel administrativo una vez conectado el sistema de publicación.</p></article>
+        <article class="news-card"><div class="news-number">02</div><h3>Archivo institucional</h3><p>Se organizarán por fecha, temporada y tipo de comunicación.</p></article>
+      </div>
+    </section>
+    <section class="section" id="entradas">
+      <div class="section-topline"><p class="eyebrow">ACCESO A COMPETENCIAS</p><span class="section-index">ENTRADAS</span></div>
+      <div class="section-heading"><h2>VIVE EL BMX<br><em>DESDE LA PISTA.</em></h2><p class="muted">Entrada general para las fechas departamentales.</p></div>
+      <div class="membership-fee" style="max-width:420px;background:#101810;color:#fff">
+        <span>PRECIO POR PERSONA Y POR FECHA</span><strong>Bs. 5</strong>
+        <p style="color:#d1d9d0;font-size:12px;line-height:1.7;margin:0">La venta electrónica y emisión de entradas QR se habilitarán después de conectar el sistema de cobros y validación de pagos.</p>
+      </div>
+      <p class="note">La Asociación deberá publicar las fechas habilitadas para venta, cupos disponibles y condiciones de ingreso.</p>
+    </section>
+    <section class="section payment-section" id="pagos">
+      <div class="section-topline"><p class="eyebrow">PAGOS Y TRANSFERENCIAS</p><span class="section-index">YAPE · QR</span></div>
+      <div class="section-heading"><h2>REALIZA TU PAGO<br><em>DE FORMA SENCILLA.</em></h2><p class="muted">Escanea el código correspondiente al concepto que necesitas pagar. El nombre del titular no se publica en esta página; aparecerá únicamente dentro de Yape al leer el código.</p></div>
+      <div class="payment-grid">
+        <article class="payment-card"><img src="assets/pagos/afiliacion-bs150.png" alt="Código QR de Yape para afiliación anual"><div><span>AFILIACIÓN ANUAL</span><strong>Bs. 150</strong><p>Cuota anual por piloto.</p></div></article>
+        <article class="payment-card"><img src="assets/pagos/inscripcion-championship-master-bs70.png" alt="Código QR de Yape para inscripción Championship o Master"><div><span>INSCRIPCIÓN DEPARTAMENTAL</span><strong>Bs. 70</strong><p>Categorías Championship o Master.</p></div></article>
+        <article class="payment-card"><img src="assets/pagos/inscripcion-challenger-crucero-equilibrio-bs50.png" alt="Código QR de Yape para inscripción Challenger, Crucero o bicicleta de equilibrio"><div><span>INSCRIPCIÓN DEPARTAMENTAL</span><strong>Bs. 50</strong><p>Bicicleta de equilibrio, Challenger o Crucero.</p></div></article>
+        <article class="payment-card"><img src="assets/pagos/entrada-departamental-bs5.png" alt="Código QR de Yape para entrada a fecha departamental"><div><span>ENTRADA POR PERSONA</span><strong>Bs. 5</strong><p>Ingreso a una fecha departamental.</p></div></article>
+      </div>
+      <p class="payment-note">Importante: realizar el pago no confirma automáticamente la afiliación ni la inscripción. Presenta el comprobante para su verificación por la Asociación.</p>
+    </section>
+
     <section class="section registration-section" id="inscripciones">
       <div class="section-topline"><p class="eyebrow">COMPETENCIAS OFICIALES</p><span class="section-index">INSCRIPCIONES</span></div>
       <div class="section-heading"><h2>INSCRÍBETE<br><em>A LA PRÓXIMA FECHA.</em></h2><p class="muted">Las inscripciones estarán disponibles para pilotos con afiliación anual aprobada y vigente.</p></div>
       <div class="registration-notice"><span class="registration-lock">🔒</span><div><h3>Acceso sujeto a afiliación vigente</h3><p>El sistema verificará el estado del piloto antes de permitir una inscripción. Los pilotos con solicitud pendiente, rechazada o documentación médica sin verificar no podrán completar el registro.</p></div></div>
       <div class="registration-steps"><article><b>01</b><h3>Inicia sesión</h3><p>Accede con la cuenta del piloto o su padre/tutor.</p></article><article><b>02</b><h3>Elige la fecha</h3><p>Selecciona una competición departamental publicada.</p></article><article><b>03</b><h3>Confirma tu inscripción</h3><p>Verifica categoría, costo y comprobante de pago.</p></article></div>
-      <p class="note">La inscripción en línea se habilitará cuando se conecte el padrón de afiliados, el calendario oficial y el sistema seguro de pagos y almacenamiento.</p>
+      <p class="note">La inscripción en línea se habilitará cuando se conecte el padrón de afiliados, el calendario oficial y el sistema seguro de pagos y almacenamiento. Como la cuenta receptora es personal, inicialmente los pagos deberán verificarse manualmente; no se anunciará confirmación bancaria automática.</p>
     </section>
 
     <section class="section categories" id="categorias">

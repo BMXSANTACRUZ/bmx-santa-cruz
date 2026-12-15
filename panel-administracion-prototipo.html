@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de administración – BMX Santa Cruz</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+body{background:#f2f4f0;color:#142014;font-family:Arial,sans-serif;margin:0}
+.admin-wrap{max-width:1050px;margin:auto;padding:28px 18px 60px}
+.admin-head{background:#101810;color:#fff;padding:28px;border-bottom:5px solid #32b64a}
+.admin-head h1{font-size:30px;margin:0 0 8px}.admin-head p{color:#cbd5ca;line-height:1.6}
+.warning{background:#fff3d9;border-left:5px solid #d89b24;padding:16px;margin:20px 0;line-height:1.6}
+.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.admin-card{background:#fff;padding:20px;border:1px solid #dce3da}
+.admin-card h2{font-size:20px;margin:0 0 14px}
+.admin-card label{display:grid;gap:6px;font-size:12px;font-weight:700;margin:12px 0}
+.admin-card input,.admin-card select,.admin-card textarea{padding:11px;border:1px solid #cbd4ca;font:inherit;width:100%;box-sizing:border-box}
+.admin-card button{background:#249b39;color:white;border:0;padding:12px 16px;font-weight:700}
+.admin-card small{color:#687368;line-height:1.5}
+@media(max-width:700px){.admin-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="admin-wrap">
+<header class="admin-head"><p>ASOCIACIÓN DEPARTAMENTAL DE BMX SANTA CRUZ</p><h1>PANEL DE ADMINISTRACIÓN</h1><p>Prototipo de organización de contenidos y documentos institucionales.</p></header>
+<div class="warning"><strong>AVISO:</strong> esta pantalla es una maqueta de interfaz. Todavía no tiene inicio de sesión seguro, permisos reales, base de datos, almacenamiento ni publicación automática. No cargues documentos personales ni información confidencial aquí. No debe habilitarse al público hasta completar el backend.</div>
+<div class="admin-grid">
+<section class="admin-card"><h2>Calendario deportivo</h2><label>Tipo de fecha<select><option>Departamental</option><option>Nacional</option></select></label><label>Número / nombre de fecha<input placeholder="Ej. 1.ª Fecha Departamental"></label><label>Fecha y hora<input type="datetime-local"></label><label>Sede / circuito<input placeholder="Circuito y ciudad"></label><label>Cierre de inscripción<input type="datetime-local"></label><label>Convocatoria PDF<input type="file" accept="application/pdf"></label><button type="button" disabled>Publicar fecha (pendiente de conexión)</button></section>
+<section class="admin-card"><h2>Reglamentos anuales</h2><label>Tipo<select><option>Reglamento departamental</option><option>Reglamento nacional</option></select></label><label>Gestión<input placeholder="Ej. 2027"></label><label>Documento PDF<input type="file" accept="application/pdf"></label><button type="button" disabled>Cargar reglamento (pendiente de conexión)</button></section>
+<section class="admin-card"><h2>Comunicados</h2><label>Título<input placeholder="Título del comunicado"></label><label>Tipo<select><option>Institucional</option><option>Convocatoria</option><option>Competencia</option><option>Resolución</option><option>Aviso importante</option></select></label><label>Contenido<textarea rows="4" placeholder="Texto del comunicado"></textarea></label><label>Imagen o PDF<input type="file" accept="image/*,application/pdf"></label><button type="button" disabled>Publicar comunicado (pendiente de conexión)</button></section>
+<section class="admin-card"><h2>Galería de fotografías y videos</h2><label>Álbum / evento<input placeholder="Ej. 1.ª Fecha Departamental 2027"></label><label>Fotografías<input type="file" accept="image/*" multiple></label><label>Enlace de video<input type="url" placeholder="Enlace de YouTube"></label><small>Recomendación: alojar videos en YouTube e insertar sus enlaces en el portal.</small><button type="button" disabled>Guardar galería (pendiente de conexión)</button></section>
+<section class="admin-card"><h2>Entradas</h2><label>Precio por entrada<input value="Bs. 5" readonly></label><label>Fecha de competencia<input placeholder="Seleccionar fecha publicada"></label><label>Cantidad disponible<input type="number" min="0"></label><small>La venta, emisión de QR y control de acceso requieren backend y validación de pagos.</small><button type="button" disabled>Habilitar venta (pendiente de conexión)</button></section>
+<section class="admin-card"><h2>Pagos de afiliación e inscripción</h2><label>Cuenta receptora<select><option>Cuenta personal de la Asociación (verificación manual)</option></select></label><label>Imagen QR bancario<input type="file" accept="image/*"></label><small>El QR estático de una cuenta personal no confirma por sí mismo el pago. Inicialmente la Secretaría deberá cotejar el movimiento bancario y aprobar manualmente cada operación. No publicar datos bancarios personales sin autorización del titular.</small><button type="button" disabled>Configurar pagos (pendiente de conexión)</button></section>
+</div>
+</main>
+</body></html>
