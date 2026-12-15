@@ -5,6 +5,7 @@ Contenido:
 - styles.css: diseño adaptable a celulares y computadoras
 - script.js: menú móvil y año automático
 - assets/logo-bmx-santa-cruz.jpg: logotipo proporcionado
+- assets/hero-bmx-santa-cruz.png: fotografía de competencia para la portada
 
 PUBLICACIÓN GRATUITA CON GITHUB PAGES:
 1. Crea una cuenta en https://github.com/ si todavía no tienes.
@@ -18,7 +19,8 @@ PUBLICACIÓN GRATUITA CON GITHUB PAGES:
 ANTES DE PUBLICAR:
 - Completar WhatsApp, correo y enlaces de redes sociales en index.html.
 - Confirmar calendario, sede, horarios y tarifas de la próxima competencia.
-- Reemplazar las fotografías de muestra por fotografías oficiales de la Asociación.
+- La portada ya utiliza la fotografía de competencia proporcionada.
+- Reemplazar otras fotografías de muestra por fotografías oficiales de la Asociación.
 - Completar nombres de directiva, historia y documentos oficiales.
 
 NOTA:
