@@ -152,3 +152,27 @@ html{scroll-padding-top:96px}
   .sponsor-logo-card{min-height:112px!important;padding:9px 8px!important}
   .sponsor-logo-card img{height:58px!important;max-height:58px!important}
 }
+
+
+/* Módulos de afiliación e inscripción: interfaz de preparación */
+.membership-section,.registration-section{background:#f3f5f1;color:#111}
+.membership-section .section-heading .muted,.registration-section .section-heading .muted{color:#5d675c}
+.membership-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start;margin-top:30px}
+.membership-aside{background:#101810;color:#fff;padding:28px;border-bottom:5px solid var(--green)}
+.membership-aside h3,.membership-form h3,.registration-notice h3{font:800 24px 'Barlow Condensed';margin:0 0 14px}
+.membership-aside p{font-size:13px;line-height:1.8;color:#d1d9d0}
+.membership-fee{padding:18px;background:#1b2b1c;margin-bottom:24px;display:flex;flex-direction:column;gap:5px}
+.membership-fee span{font-size:10px;letter-spacing:1.5px;color:#c2d2c1}.membership-fee strong{font:900 42px 'Barlow Condensed';color:#65db63}
+.membership-security{border-top:1px solid #435044;padding-top:15px;color:#b9e9b6!important}
+.membership-form{background:#fff;padding:26px;display:grid;gap:14px;box-shadow:0 10px 28px rgba(0,0,0,.06)}
+.membership-form label{display:grid;gap:7px;font-size:11px;font-weight:800;color:#273127}
+.membership-form input,.membership-form select{width:100%;padding:12px;border:1px solid #cbd3ca;background:#fbfcfa;font:inherit;font-size:13px;color:#1b241b;min-width:0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.full-field{grid-column:1/-1}
+.medical-requirement{padding:14px;background:#edf4eb;border-left:4px solid var(--green);font-size:12px;line-height:1.7;color:#263326}
+.membership-form .consent-line{display:flex;align-items:flex-start;flex-direction:row;gap:9px;font-weight:500;line-height:1.6}.membership-form .consent-line input{width:auto;margin-top:3px;accent-color:var(--green)}
+.membership-form button{border:0;cursor:pointer;justify-self:start}.membership-form .form-status{color:#7b5b14}
+.registration-notice{display:flex;gap:18px;align-items:flex-start;padding:24px;background:#101810;color:#fff;border-left:5px solid var(--green);margin:28px 0}
+.registration-lock{font-size:28px}.registration-notice h3{margin-bottom:7px}.registration-notice p{margin:0;color:#d1d9d0;font-size:13px;line-height:1.8}
+.registration-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.registration-steps article{padding:22px;background:#fff;border:1px solid #dce2da}.registration-steps b{font:900 28px 'Barlow Condensed';color:#239b35}.registration-steps h3{font:800 21px 'Barlow Condensed';margin:8px 0}.registration-steps p{font-size:12px;color:#586257;line-height:1.7;margin:0}
+@media(max-width:800px){.membership-layout{grid-template-columns:1fr}.registration-steps{grid-template-columns:1fr}}
+@media(max-width:560px){.form-grid{grid-template-columns:1fr}.full-field{grid-column:auto}.membership-form{padding:18px}.registration-notice{padding:18px}}

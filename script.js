@@ -46,3 +46,39 @@ if (complaintForm) {
     status.textContent = 'La vista previa funciona, pero el canal aún no está conectado. Esta información no se envió ni se guardó. No ingreses datos reales hasta que se habilite el servicio seguro.';
   });
 }
+
+
+// Afiliación: cálculo de edad y validación visual de archivos. No envía información.
+const birthInput = document.getElementById('pilot-birth');
+const medicalRequirement = document.getElementById('medical-requirement');
+const coverageInput = document.getElementById('coverage-file');
+if (birthInput && medicalRequirement && coverageInput) {
+  birthInput.addEventListener('change', () => {
+    if (!birthInput.value) return;
+    const birth = new Date(birthInput.value + 'T12:00:00');
+    const today = new Date();
+    let age = today.getFullYear() - birth.getFullYear();
+    const beforeBirthday = today.getMonth() < birth.getMonth() || (today.getMonth() === birth.getMonth() && today.getDate() < birth.getDate());
+    if (beforeBirthday) age--;
+    if (age < 0) { medicalRequirement.textContent = 'La fecha de nacimiento no es válida.'; coverageInput.required = true; return; }
+    if (age >= 5) {
+      medicalRequirement.textContent = 'REQUISITO OBLIGATORIO: adjuntar póliza o certificado vigente de seguro contra accidentes.';
+    } else {
+      medicalRequirement.textContent = 'Para menores de 5 años: adjuntar constancia de Caja de Salud, seguro particular o SUS.';
+    }
+  });
+}
+const acceptedDocs = ['application/pdf','image/jpeg','image/png','image/webp'];
+['coverage-file','membership-payment'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('change', () => {
+    if (el.files.length && !acceptedDocs.includes(el.files[0].type)) {
+      alert('Formato no admitido. Adjunta un PDF, JPG, PNG o WEBP.'); el.value = '';
+    }
+  });
+});
+const membershipForm = document.getElementById('membership-form');
+if (membershipForm) membershipForm.addEventListener('submit', event => {
+  event.preventDefault();
+  document.getElementById('membership-status').textContent = 'La validación visual está lista, pero el servicio todavía no está conectado. No se envió ni guardó ningún dato o archivo. La afiliación y el pago aún no se registraron.';
+});

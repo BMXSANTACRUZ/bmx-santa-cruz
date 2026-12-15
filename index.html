@@ -16,7 +16,7 @@
     </a>
     <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Navegación principal">
-      <a href="#asociacion">Asociación</a><a href="#calendario">Calendario</a>
+      <a href="#asociacion">Asociación</a><a href="#afiliacion">Afiliación</a><a href="#calendario">Calendario</a><a href="#inscripciones">Inscripciones</a>
       <a href="#categorias">Categorías</a><a href="#noticias">Noticias</a>
       <a href="#galeria">Galería</a><a href="#videos">Videos</a><a href="#tribunal">Tribunal</a><a href="#contacto">Contacto</a><a class="nav-whatsapp" href="https://wa.me/59178450481?text=Hola%2C%20me%20comunico%20con%20la%20Asociaci%C3%B3n%20Departamental%20de%20BMX%20Santa%20Cruz." target="_blank" rel="noopener">WhatsApp ↗</a>
     </nav>
@@ -53,6 +53,39 @@
       </div>
     </section>
 
+    <section class="section membership-section" id="afiliacion">
+      <div class="section-topline"><p class="eyebrow">PADRÓN DEPORTIVO</p><span class="section-index">AFILIACIÓN ANUAL</span></div>
+      <div class="section-heading"><h2>FORMA PARTE<br><em>DE BMX SANTA CRUZ.</em></h2><p class="muted">Solicitud de afiliación individual para la gestión deportiva. Cuota anual: Bs. 150 por piloto.</p></div>
+      <div class="membership-layout">
+        <div class="membership-aside">
+          <div class="membership-fee"><span>CUOTA ANUAL POR PILOTO</span><strong>Bs. 150</strong></div>
+          <h3>Documentación de cobertura médica</h3>
+          <p><strong>Desde los 5 años:</strong> es obligatorio adjuntar póliza o certificado vigente de seguro contra accidentes.</p>
+          <p><strong>Menores de 5 años:</strong> podrán acreditar cobertura de Caja de Salud, seguro particular o Sistema Único de Salud (SUS).</p>
+          <p class="membership-security">La solicitud queda pendiente de revisión. La afiliación solo se considera aprobada después de la verificación administrativa.</p>
+        </div>
+        <form class="membership-form" id="membership-form">
+          <h3>Datos del piloto</h3>
+          <div class="form-grid">
+            <label>Nombre completo del piloto<input name="pilot_name" required maxlength="160" autocomplete="name" placeholder="Nombre y apellidos"></label>
+            <label>Fecha de nacimiento<input name="birth_date" id="pilot-birth" type="date" required></label>
+            <label>Documento de identidad<input name="pilot_document" required maxlength="40" placeholder="CI / documento"></label>
+            <label>Categoría<select name="category" required><option value="">Seleccionar categoría</option><option>Championship</option><option>Challenger</option><option>Cruceros</option><option>Strider</option></select></label>
+            <label>Club o equipo<input name="club" maxlength="120" placeholder="Si corresponde"></label>
+            <label>Teléfono de contacto<input name="phone" required maxlength="40" type="tel" placeholder="Teléfono del responsable"></label>
+            <label class="full-field">Nombre del padre, madre o tutor (si es menor de edad)<input name="guardian" maxlength="160" placeholder="Nombre completo"></label>
+            <label class="full-field">Correo electrónico de contacto<input name="email" type="email" maxlength="160" placeholder="correo@ejemplo.com"></label>
+          </div>
+          <div id="medical-requirement" class="medical-requirement" aria-live="polite">Ingresa la fecha de nacimiento para mostrar el requisito de cobertura médica.</div>
+          <label id="coverage-label">Documento de cobertura médica (PDF o imagen)<input id="coverage-file" name="coverage_file" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" required></label>
+          <label>Comprobante de pago de afiliación – Bs. 150 (PDF o imagen)<input id="membership-payment" name="payment_receipt" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" required></label>
+          <label class="consent-line"><input type="checkbox" required> Declaro que los datos y documentos proporcionados son auténticos y autorizo su revisión para el trámite de afiliación.</label>
+          <button class="button button-green" type="submit">Preparar solicitud de afiliación</button>
+          <p class="form-status" id="membership-status" role="status">Formulario demostrativo. Todavía no transmite ni almacena datos o archivos. No cargues documentación real hasta que se habilite el servicio seguro.</p>
+        </form>
+      </div>
+    </section>
+
     <section class="section dark-section" id="calendario">
       <div class="section-topline"><p class="eyebrow">AGENDA DEPORTIVA</p><span class="section-index">01 / CALENDARIO</span></div>
       <div class="section-heading">
@@ -69,6 +102,14 @@
         <a class="event-arrow" href="#contacto" aria-label="Consultar información">↗</a>
       </article>
       <p class="note">Consulta las convocatorias oficiales y los horarios actualizados en nuestras redes sociales antes de cada competencia.</p>
+    </section>
+
+    <section class="section registration-section" id="inscripciones">
+      <div class="section-topline"><p class="eyebrow">COMPETENCIAS OFICIALES</p><span class="section-index">INSCRIPCIONES</span></div>
+      <div class="section-heading"><h2>INSCRÍBETE<br><em>A LA PRÓXIMA FECHA.</em></h2><p class="muted">Las inscripciones estarán disponibles para pilotos con afiliación anual aprobada y vigente.</p></div>
+      <div class="registration-notice"><span class="registration-lock">🔒</span><div><h3>Acceso sujeto a afiliación vigente</h3><p>El sistema verificará el estado del piloto antes de permitir una inscripción. Los pilotos con solicitud pendiente, rechazada o documentación médica sin verificar no podrán completar el registro.</p></div></div>
+      <div class="registration-steps"><article><b>01</b><h3>Inicia sesión</h3><p>Accede con la cuenta del piloto o su padre/tutor.</p></article><article><b>02</b><h3>Elige la fecha</h3><p>Selecciona una competición departamental publicada.</p></article><article><b>03</b><h3>Confirma tu inscripción</h3><p>Verifica categoría, costo y comprobante de pago.</p></article></div>
+      <p class="note">La inscripción en línea se habilitará cuando se conecte el padrón de afiliados, el calendario oficial y el sistema seguro de pagos y almacenamiento.</p>
     </section>
 
     <section class="section categories" id="categorias">

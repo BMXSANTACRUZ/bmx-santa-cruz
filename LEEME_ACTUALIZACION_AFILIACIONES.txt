@@ -1,0 +1,28 @@
+ACTUALIZACION BMX SANTA CRUZ – AFILIACIONES E INSCRIPCIONES
+
+Incluye:
+- Nuevo acceso de navegación a Afiliación e Inscripciones.
+- Formulario visual de solicitud de afiliación individual.
+- Cuota anual indicada: Bs. 150 por piloto.
+- Carga de documento de cobertura médica y comprobante de pago en PDF, JPG, PNG o WEBP.
+- Regla de cobertura: desde los 5 años, póliza/certificado vigente de seguro contra accidentes; menores de 5 años, constancia de Caja de Salud, seguro particular o SUS.
+- Cálculo visual de edad según fecha de nacimiento.
+- Sección de inscripciones con la regla de afiliación anual aprobada y vigente.
+- Se conservan los logotipos de auspiciadores originales y su tamaño visual reducido.
+
+IMPORTANTE – ESTADO TÉCNICO
+Esta entrega es una actualización de la interfaz pública (frontend/prototipo). Los formularios NO envían, guardan ni transmiten datos o documentos. No existe todavía conexión con Google Drive, base de datos, cuentas de usuario, autenticación, pagos ni panel privado. No utilizar el formulario con información real hasta implementar y probar el backend seguro.
+
+Permisos acordados para el futuro panel privado:
+- Presidente: revisión y aprobación administrativa.
+- Secretaria: recepción y revisión documental, pagos y padrón.
+- Director Técnico: consulta de pilotos habilitados, categorías y validación deportiva.
+Cada uno deberá tener usuario individual. Las acciones deberán quedar registradas.
+
+Para publicar en GitHub Pages:
+1. Descomprimir el ZIP.
+2. Subir y reemplazar los archivos del sitio en la raíz del repositorio (index.html, styles.css, script.js y carpeta assets), conservando los archivos originales de patrocinadores.
+3. Confirmar cambios en la rama main.
+4. Esperar la publicación de GitHub Pages y recargar con Ctrl+F5.
+
+No se ha publicado automáticamente en GitHub Pages.
