@@ -1,0 +1,27 @@
+BMX SANTA CRUZ - SITIO WEB INICIAL
+
+Contenido:
+- index.html: página principal
+- styles.css: diseño adaptable a celulares y computadoras
+- script.js: menú móvil y año automático
+- assets/logo-bmx-santa-cruz.jpg: logotipo proporcionado
+
+PUBLICACIÓN GRATUITA CON GITHUB PAGES:
+1. Crea una cuenta en https://github.com/ si todavía no tienes.
+2. Crea un repositorio público llamado bmx-santa-cruz-web.
+3. Sube todos los archivos y carpetas de este paquete (no subas solamente el ZIP).
+4. En el repositorio entra a Settings > Pages.
+5. En Build and deployment selecciona Deploy from a branch.
+6. Elige la rama main y la carpeta /(root), guarda.
+7. GitHub te mostrará la dirección pública del sitio cuando termine la publicación.
+
+ANTES DE PUBLICAR:
+- Completar WhatsApp, correo y enlaces de redes sociales en index.html.
+- Confirmar calendario, sede, horarios y tarifas de la próxima competencia.
+- Reemplazar las fotografías de muestra por fotografías oficiales de la Asociación.
+- Completar nombres de directiva, historia y documentos oficiales.
+
+NOTA:
+Es una web estática; no incluye panel administrativo ni base de datos. Para cambiar textos,
+fechas o fotos se editan los archivos y se vuelven a subir. El hosting de GitHub Pages para
+sitios estáticos puede utilizarse sin costo en repositorios públicos, sujeto a sus condiciones.
