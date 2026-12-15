@@ -41,3 +41,105 @@ html{scroll-padding-top:96px}
 #tribunal{scroll-margin-top:96px}
 .brand img{display:block;object-fit:contain;object-position:left center}
 @media(min-width:801px){.main-nav{gap:clamp(12px,1.5vw,24px);font-size:11px}.site-header{padding-left:clamp(16px,4vw,60px);padding-right:clamp(16px,4vw,60px)}}
+
+
+/* Galerías institucionales */
+.gallery-section{background:#f0f2ed}
+.gallery-section .section-heading,.video-section .section-heading{display:flex;justify-content:space-between;align-items:end;gap:28px;margin:12px 0 34px}
+.photo-gallery{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.gallery-photo{position:relative;display:block;min-height:320px;overflow:hidden;background:#111}
+.gallery-photo img{width:100%;height:100%;min-height:320px;object-fit:cover;display:block;transition:transform .35s}
+.gallery-photo:hover img{transform:scale(1.025)}
+.gallery-photo span{position:absolute;left:18px;bottom:18px;background:#050805dd;color:#fff;padding:10px 14px;font-size:11px;font-weight:800}
+.gallery-empty,.video-instructions{display:flex;flex-direction:column;justify-content:center;padding:32px;border:1px dashed #9ba69a;background:#fff;min-height:220px}
+.gallery-empty strong,.video-instructions strong{font:800 25px 'Barlow Condensed';text-transform:uppercase}
+.gallery-empty p,.video-instructions p,.gallery-note{font-size:12px;line-height:1.8;color:#667066}
+.gallery-note{margin-top:18px}
+.video-section{background:#080d09;color:#fff}
+.video-section .section-heading h2{color:#fff}
+.video-gallery{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.video-placeholder{min-height:280px;background:linear-gradient(135deg,#142016,#080d09);border:1px solid #344036;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px}
+.play-mark{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#071008;padding-left:4px;font-size:20px}
+.video-placeholder h3{font:800 27px 'Barlow Condensed';margin:18px 0 6px}
+.video-placeholder p{max-width:440px;color:#aeb7ae;font-size:12px;line-height:1.8}
+.video-instructions{background:#111812;border-color:#344036;color:#fff}
+.video-instructions p{color:#aeb7ae}
+/* Formulario de denuncia */
+.complaint-form{display:grid;gap:10px;background:#080d09;border:1px solid #39463a;padding:24px}
+.complaint-form>label:not(.consent-line){font-size:11px;font-weight:800;color:#fff;margin-top:5px}
+.complaint-form input[type=text],.complaint-form textarea,.complaint-form input[type=file]{width:100%;background:#121a13;color:#fff;border:1px solid #465247;border-radius:2px;padding:12px;font:12px Inter,Arial,sans-serif}
+.complaint-form textarea{resize:vertical;line-height:1.7}
+.complaint-form input:focus,.complaint-form textarea:focus{outline:2px solid var(--green);outline-offset:1px}
+.form-help{font-size:10px;line-height:1.6;color:#9ba69a}
+.consent-line{display:flex;align-items:flex-start;gap:10px;color:#c4ccc3;font-size:10px;line-height:1.7;margin:8px 0}
+.consent-line input{margin-top:2px;accent-color:var(--green);flex-shrink:0}
+.complaint-form button{border:0;cursor:pointer;justify-self:start}
+.form-status{font-size:10px;line-height:1.7;color:#f0d58a;margin:0}
+.evidence-preview{display:flex;flex-wrap:wrap;gap:8px}
+.evidence-preview img{width:76px;height:76px;object-fit:cover;border:1px solid #465247}
+@media(max-width:800px){.gallery-section .section-heading,.video-section .section-heading{display:block}.photo-gallery,.video-gallery{grid-template-columns:1fr}.gallery-photo,.gallery-photo img{min-height:240px}.gallery-empty{min-height:150px}.complaint-form{padding:17px}}
+
+
+/* Actualización institucional: normativa pública, categorías visuales y patrocinadores */
+.category-card{
+  min-height:300px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+  color:#fff;
+  border:0;
+  border-bottom:5px solid var(--green);
+  background-image:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.82) 100%),url('assets/hero-bmx-santa-cruz.png');
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+  box-shadow:0 12px 28px rgba(0,0,0,.12);
+}
+.category-championship{background-position:12% center}
+.category-challenger{background-position:42% center}
+.category-cruisers{background-position:72% center}
+.category-strider{background-position:95% center}
+.category-card>span{color:#fff;font:800 14px 'Barlow Condensed';text-shadow:0 2px 8px #000}
+.category-card-copy{position:relative;z-index:1}
+.category-card h3{font:900 30px 'Barlow Condensed';margin:0 0 8px;color:#fff;letter-spacing:.5px}
+.category-card p{font-size:12px;line-height:1.7;color:#f1f3ef;margin:0;max-width:240px}
+.category-card:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(36,179,59,.10),transparent 55%);pointer-events:none}
+.tribunal-documents{
+  margin-top:48px;padding:28px;
+  display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;
+  background:#111a12;border:1px solid #344036;
+}
+.tribunal-documents h3{font:800 30px 'Barlow Condensed';margin:0 0 10px}
+.tribunal-documents p{font-size:12px;line-height:1.8;color:#b8c1b7;margin:0;max-width:680px}
+.tribunal-document-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;max-width:430px}
+.tribunal-document-actions .button-outline{border-color:#7c897c}
+.tribunal-document-actions p{flex-basis:100%;font-size:11px}
+.tribunal-document-actions p a{color:var(--green);font-weight:800}
+.sponsor-logo-grid{
+  max-width:1050px;margin:34px auto 0;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+}
+.sponsor-logo-slot{
+  min-height:105px;display:flex;align-items:center;justify-content:center;
+  padding:18px;background:#fff;border:1px dashed #aab4a8;
+  color:#7b857a;font-size:10px;font-weight:800;letter-spacing:1.2px;
+}
+.sponsor-note{font-size:11px;color:#687267;margin:18px auto 0;max-width:650px;line-height:1.7}
+@media(max-width:800px){
+  .category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .category-card{min-height:245px}
+  .tribunal-documents{grid-template-columns:1fr;padding:22px}
+  .sponsor-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+  .category-grid{grid-template-columns:1fr}
+  .category-card{min-height:220px}
+  .sponsor-logo-grid{grid-template-columns:1fr 1fr}
+  .tribunal-document-actions .button{width:100%;text-align:center}
+}
+
+/* Logotipos de auspiciadores: conservar el archivo y mostrarlo completo */
+.sponsor-logo-card{background:#fff;overflow:hidden}
+.sponsor-logo-card img{width:100%;height:115px;object-fit:contain;object-position:center;display:block}
